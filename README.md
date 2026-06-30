@@ -9,12 +9,12 @@ A first-person shooter game developed using Unreal Engine, focused on gameplay m
 First-person gameplay, 
 NPC enemies with detection system, 
 AI that tracks player position and reacts dynamically, 
-Use of pre-made assets and character models
+Use of pre-made assets and character models.
 
 🛠️ Technologies
 
 Unreal Engine, 
-Blueprint system
+Blueprint system.
 
 🎯 Goal
 
